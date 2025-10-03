@@ -1,0 +1,22 @@
+# База данных
+*.db
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+__pycache__/
+*.pyc
+
+# Виртуальное окружение
+venv/
+.venv/
+
+# IDE (PyCharm, VSCode)
+.idea/
+.vscode/
+
+# Файлы окружения
+.env
